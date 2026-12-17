@@ -1,0 +1,20 @@
+{
+  "name": "inci-comedogenic-parser",
+  "version": "1.0.0",
+  "description": "Zero-dependency JavaScript parser for cosmetic INCI lists with 1%-line threshold detection and comedogenic, fungal-acne, and pregnancy screening.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "skincare",
+    "inci",
+    "comedogenic",
+    "fungal-acne",
+    "cosmetics",
+    "parser"
+  ],
+  "homepage": "https://noncomedogenicchecker.com/",
+  "license": "MIT"
+}
