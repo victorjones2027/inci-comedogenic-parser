@@ -52,6 +52,33 @@ npm test
 
 This library is an educational cosmetic INCI parsing heuristic, not medical or dermatological advice.
 
+## Publications & References
+
+### Core Tools (PoreLab)
+- [Non-Comedogenic & 4-Mode INCI Checker](https://noncomedogenicchecker.com/)
+- [Side-by-Side Formula Comparison Tool](https://noncomedogenicchecker.com/compare/)
+- [Safer Skincare Dupe Finder](https://noncomedogenicchecker.com/dupes/)
+- [Active Ingredient Conflict Checker](https://noncomedogenicchecker.com/conflict-checker/)
+- [Top 100 Audited Skincare Bestsellers](https://noncomedogenicchecker.com/best/)
+- [INCI Ingredient Dossiers](https://noncomedogenicchecker.com/ingredients/)
+
+### Technical Articles & Public Profiles
+- [GitHub Gist: inci-1-percent-parser.js](https://gist.github.com/victorjones2027/e4e38a06f227037fba4cbbb468293423)
+- [DEV Community: Parsing Cosmetic INCI Labels in JavaScript](https://dev.to/victorjones2027/parsing-cosmetic-inci-labels-in-javascript-handling-the-1-rule-slash-copolymers-emulsifier-2c07)
+- [DEV Community: We Audited 32 Viral Skincare, SPF & Makeup Formulas](https://dev.to/victorjones2027/we-audited-32-viral-skincare-spf-makeup-formulas-with-551-inci-rules-only-3-passed-all-4-modes-4kld)
+- [Hashnode: Beyond 0–5 Pore Ratings (Malassezia & Pregnancy Rules)](https://victorjones2027.hashnode.dev/beyond-0-5-pore-ratings-engineering-fungal-acne-pregnancy-safe-inci-rules-in-javascript)
+- [Substack: We Audited 100 Viral Skincare Bestsellers Across 4 Safety Modes](https://victorjones828097.substack.com/p/we-audited-100-viral-skincare-bestsellers)
+- [WordPress: How 1%-Line Positional Weighting Changes Non-Comedogenic & Fungal Acne Scores](https://noncomedogenicchecker.wordpress.com/2026/12/22/how-1-line-positional-weighting-changes-non-comedogenic-fungal-acne-scores-2026-audit/)
+- [Blogger: 2026 Non-Comedogenic & Fungal Acne Guide](https://porelab-inci.blogspot.com/2026/12/2026-non-comedogenic-fungal-acne-guide.html)
+- [Google Sites: PoreLab 2026 INCI Reference](https://sites.google.com/view/porelab-inci-reference-2026)
+- [GitBook: PoreLab INCI Methodology](https://porelab.gitbook.io/porelab-docs/porelab-inci-methodology)
+- [Linktree: @porelab](https://linktr.ee/porelab)
+- [Pinterest Business: @porelab2026](https://www.pinterest.com/porelab2026/)
+- [Twelve Tools: PoreLab](https://twelve.tools/noncomedogenicchecker)
+- [Fazier: PoreLab](https://fazier.com/launches/porelab)
+- [PeerPush: PoreLab](https://peerpush.com/p/porelab)
+- [Indie Hackers: PoreLab](https://www.indiehackers.com/product/porelab)
+
 ## License
 
 MIT © Victor Jones
