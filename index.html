@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PoreLab 2026 Open Cosmetic INCI Audit &amp; 1%-Line Reference</title>
+  <meta name="description" content="Open MIT-licensed 2026 skincare ingredient audit: 912 canonical INCI rules, 100 bestselling formulas, and 14 sunscreen, makeup, and haircare benchmarks." />
+  <style>
+    :root { --bg:#fbf7f5; --card:#ffffff; --ink:#22181e; --muted:#685860; --rose:#b03e66; --sage:#277660; --line:#e5d6da; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+    main { max-width:920px; margin:0 auto; padding:40px 20px 64px; }
+    header { border-bottom:2px solid var(--rose); padding-bottom:20px; margin-bottom:28px; }
+    .tag { display:inline-block; background:#f3e0e7; color:var(--rose); font-size:12px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; padding:4px 12px; border-radius:99px; }
+    h1 { font-family:Georgia,serif; font-size:34px; line-height:1.2; margin:14px 0 10px; }
+    h2 { font-family:Georgia,serif; font-size:23px; margin:34px 0 12px; }
+    p.lead { color:var(--muted); font-size:17px; margin:0; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:14px; margin:20px 0; }
+    .stat { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; }
+    .stat strong { display:block; font-size:28px; color:var(--rose); line-height:1.15; }
+    .stat span { color:var(--muted); font-size:13px; }
+    table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; margin:12px 0 20px; font-size:14px; }
+    th, td { padding:10px 12px; text-align:left; border-bottom:1px solid var(--line); }
+    th { background:#f6eef0; font-weight:700; }
+    tr:last-child td { border-bottom:none; }
+    .ok { color:var(--sage); font-weight:700; }
+    .warn { color:var(--rose); font-weight:700; }
+    a { color:var(--rose); text-decoration:underline; text-underline-offset:2px; }
+    a:hover { color:var(--ink); }
+    ul.links { columns:2; padding-left:18px; }
+    @media (max-width:640px) { ul.links { columns:1; } h1 { font-size:27px; } }
+    footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="tag">Open Data Reference (2026)</span>
+      <h1>PoreLab: Open Cosmetic INCI Audit &amp; 1%-Line Benchmark</h1>
+      <p class="lead">Independent, zero-login cosmetic ingredient dataset covering <strong>912 canonical INCI rules</strong>, <strong>863 aliases</strong>, and <strong>100 bestselling skincare, SPF, and makeup labels</strong>. Licensed MIT.</p>
+    </header>
+
+    <section class="grid" aria-label="Headline audit statistics">
+      <div class="stat"><strong>9 / 100</strong><span>Cleared all 4 screening modes simultaneously</span></div>
+      <div class="stat"><strong>88%</strong><span>Triggered at least one Malassezia (FA) flag</span></div>
+      <div class="stat"><strong>29</strong><span>Pore-safe (&gt;=80) yet FA-flagged (&lt;70) gaps</span></div>
+      <div class="stat"><strong>60 / 100</strong><span>Average sunscreen pregnancy screening score</span></div>
+    </section>
+
+    <h2>Why the FDA/EU 1% Line Matters</h2>
+    <p>Under FDA and EU cosmetic labeling rules, ingredients at or below 1% concentration may appear in any order after anchor markers such as <code>Phenoxyethanol</code>, <code>Xanthan Gum</code>, or <code>Carbomer</code>. Rather than treating every label as a flat blacklist, <a href="https://noncomedogenicchecker.com/">PoreLab</a> applies positional concentration weighting (<code>1.25x</code> Top-5 core, <code>0.70x</code> mid-formula, <code>0.22x</code> trace &lt;=1%, and <code>0.45x</code> rinse-off scaling for cleansers and shampoos). Read the full methodology in the <a href="https://noncomedogenicchecker.com/guides/how-to-read-inci-1-percent-line/">INCI 1%-line guide</a>.</p>
+
+    <h2>Rule Coverage Across 912 Canonical INCI Entries</h2>
+    <table>
+      <thead><tr><th>Screening Mode</th><th>Flagged Rules</th><th>Interactive Tool</th></tr></thead>
+      <tbody>
+        <tr><td>Comedogenic (0-5 scale)</td><td>120 flagged (69 high risk, rating 3-5)</td><td><a href="https://noncomedogenicchecker.com/pore-clogging-ingredients-checker/">Pore-Clogging Checker</a></td></tr>
+        <tr><td>Fungal Acne (Malassezia)</td><td>219 flagged (197 confirmed, 22 caution)</td><td><a href="https://noncomedogenicchecker.com/fungal-acne-checker/">Fungal Acne Checker</a></td></tr>
+        <tr><td>Pregnancy Watchlist</td><td>58 flagged (14 avoid, 44 caution)</td><td><a href="https://noncomedogenicchecker.com/pregnancy-safe-skincare-checker/">Pregnancy-Safe Checker</a></td></tr>
+        <tr><td>Barrier Sensitivity</td><td>71 flagged (irritant level &gt;=2; 21 level 3)</td><td><a href="https://noncomedogenicchecker.com/sensitive-skin-checker/">Sensitive Skin Checker</a></td></tr>
+      </tbody>
+    </table>
+
+    <h2>14-Product Safe Swaps Benchmark (Sunscreen, Makeup, Haircare)</h2>
+    <table>
+      <thead><tr><th>Product (Category)</th><th>Tier</th><th>Pore</th><th>FA</th><th>Preg</th><th>Sens</th></tr></thead>
+      <tbody>
+        <tr><td>Alima Pure Satin Matte Foundation (Makeup)</td><td class="ok">Tier 1 (0/0)</td><td>100</td><td>100</td><td>100</td><td>100</td></tr>
+        <tr><td>bareMinerals Original Loose Powder SPF 15 (Makeup)</td><td class="ok">Tier 1 (0/0)</td><td>97</td><td>100</td><td>100</td><td>85</td></tr>
+        <tr><td>Rohto Skin Aqua UV Super Moisture Milk (SPF)</td><td class="ok">Tier 1 (0/0)</td><td>97</td><td>100</td><td>64</td><td>94</td></tr>
+        <tr><td>Nivea Sun Protect Super Water Gel SPF 50 (SPF)</td><td class="ok">Tier 1 (0/0)</td><td>99</td><td>100</td><td>40</td><td>62</td></tr>
+        <tr><td>Banana Boat Light As Air Lotion SPF 50 (SPF)</td><td class="ok">Tier 1 (0/0)</td><td>95</td><td>100</td><td>40</td><td>39</td></tr>
+        <tr><td>Pantene Sheer Volume Shampoo (Haircare, rinse-off)</td><td class="ok">Tier 1 (0/0)</td><td>87</td><td>100</td><td>92</td><td>53</td></tr>
+        <tr><td>EltaMD UV Clear Broad-Spectrum SPF 46 (SPF)</td><td>Tier 2</td><td>97</td><td>87</td><td>88</td><td>91</td></tr>
+        <tr><td>DRMTLGY Broad Spectrum SPF 45 (SPF)</td><td>Tier 2</td><td>98</td><td>82</td><td>88</td><td>91</td></tr>
+        <tr><td>SEEN Shampoo Fragrance Free (Haircare, rinse-off)</td><td>Tier 2</td><td>97</td><td>89</td><td>100</td><td>99</td></tr>
+        <tr><td>Vanicream Free &amp; Clear Shampoo (Haircare, rinse-off)</td><td>Tier 2</td><td>96</td><td>89</td><td>100</td><td>99</td></tr>
+        <tr><td>Fenty Pro Filt'r Soft Matte Foundation (Makeup)</td><td class="warn">Rejected (Salt 5/5)</td><td>87</td><td>100</td><td>88</td><td>79</td></tr>
+        <tr><td>Catrice HD Liquid Coverage Foundation (Makeup)</td><td class="warn">Rejected (Salt 5/5)</td><td>67</td><td>100</td><td>88</td><td>77</td></tr>
+        <tr><td>Neutrogena T/Sal 3% Shampoo (Haircare, rinse-off)</td><td class="warn">Rejected (Salt 5/5)</td><td>78</td><td>100</td><td>95</td><td>78</td></tr>
+        <tr><td>CoTZ Sensitive SPF 40 Mineral (SPF)</td><td class="warn">Rejected (5 FA)</td><td>54</td><td>35</td><td>100</td><td>84</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Explore Tools, Guides &amp; Open Archives</h2>
+    <ul class="links">
+      <li><a href="https://noncomedogenicchecker.com/research/top-100-skincare-comedogenic-audit-2026/">2026 Top 100 Skincare Audit Report</a></li>
+      <li><a href="https://noncomedogenicchecker.com/best/non-comedogenic-sunscreens/">Best Non-Comedogenic Sunscreens</a></li>
+      <li><a href="https://noncomedogenicchecker.com/best/fungal-acne-safe-makeup/">Best Fungal Acne-Safe Makeup</a></li>
+      <li><a href="https://noncomedogenicchecker.com/haircare-pore-clogging-checker/">Haircare Pore-Clogging Checker</a></li>
+      <li><a href="https://noncomedogenicchecker.com/ingredients/sodium-chloride/">Sodium Chloride (5/5) Dossier</a></li>
+      <li><a href="https://noncomedogenicchecker.com/compare/">Side-by-Side Formula Compare Tool</a></li>
+      <li><a href="https://zenodo.org/records/25742538">Zenodo Open Dataset (DOI: 10.5281/zenodo.25742538)</a></li>
+      <li><a href="https://github.com/victorjones2027/inci-comedogenic-parser">GitHub: inci-comedogenic-parser (v1.2.1 + MCP)</a></li>
+      <li><a href="https://inci-comedogenic-parser.readthedocs.io/en/latest/">Read the Docs Documentation</a></li>
+    </ul>
+
+    <footer>
+      Disclaimer: PoreLab provides educational cosmetic-labeling heuristics based on published INCI rules, not medical, obstetric, or dermatological advice. Licensed MIT (c) 2026 Victor Jones / PoreLab.
+    </footer>
+  </main>
+</body>
+</html>
