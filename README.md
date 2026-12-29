@@ -46,6 +46,20 @@ console.log({
 });
 ```
 
+## Local MCP Server (Node.js 18+, Zero Dependencies)
+
+A zero-dependency local **Model Context Protocol (MCP)** server (stdio JSON-RPC 2.0) embedding all **912 canonical INCI rules** lives in [`mcp-server/`](./mcp-server/).
+
+Exposed MCP tools:
+- `check_inci_list`: 1%-line weighted 4-mode scoring (`comedogenic`, `fungal_acne`, `pregnancy`, `sensitive`) with synergy alerts and PoreLab deep links.
+- `lookup_ingredient`: single canonical INCI or alias lookup with full risk profile and reference URL.
+- `list_high_risk_triggers`: filter high-risk triggers by `comedogenic`, `fungal_acne`, or `pregnancy`.
+
+```bash
+node ./mcp-server/src/server.js
+cd mcp-server && npm test
+```
+
 ## Run Tests
 
 Requires Node.js 18+ (zero external dependencies):

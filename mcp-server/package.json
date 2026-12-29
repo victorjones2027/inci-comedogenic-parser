@@ -1,0 +1,33 @@
+{
+  "name": "porelab-inci-mcp-server",
+  "version": "1.0.0",
+  "description": "Zero-dependency local MCP server for cosmetic INCI ingredient checking (912 canonical rules, FDA/EU 1%-line weighting, comedogenic, fungal-acne, pregnancy, and barrier-irritant screening).",
+  "type": "module",
+  "bin": {
+    "porelab-inci-mcp-server": "./src/server.js"
+  },
+  "main": "./src/server.js",
+  "scripts": {
+    "start": "node ./src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "skincare",
+    "inci",
+    "comedogenic",
+    "fungal-acne",
+    "cosmetics"
+  ],
+  "homepage": "https://noncomedogenicchecker.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/victorjones2027/porelab-inci-mcp-server.git"
+  },
+  "license": "MIT"
+}
