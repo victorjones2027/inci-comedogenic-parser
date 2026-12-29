@@ -1,5 +1,7 @@
 # inci-comedogenic-parser
 
+[![inci-comedogenic-parser MCP server](https://glama.ai/mcp/servers/victorjones2027/inci-comedogenic-parser/badges/score.svg)](https://glama.ai/mcp/servers/victorjones2027/inci-comedogenic-parser)
+
 Zero-dependency JavaScript (ESM) utility for parsing cosmetic **INCI (International Nomenclature of Cosmetic Ingredients)** labels, estimating the **1% formulation threshold line**, and running heuristic **non-comedogenic, fungal-acne (Malassezia), and pregnancy safety** checks.
 
 Built and maintained by [**PoreLab**](https://noncomedogenicchecker.com/) - try the full free web app with **912 canonical INCI rules**, **863 aliases**, **emulsifier synergy checks**, and **AI bottle label photo OCR** at [noncomedogenicchecker.com](https://noncomedogenicchecker.com/).
@@ -107,6 +109,15 @@ This library and its accompanying datasets are educational cosmetic INCI parsing
 - [Fazier: PoreLab](https://fazier.com/launches/porelab)
 - [PeerPush: PoreLab](https://peerpush.com/p/porelab)
 - [Indie Hackers: PoreLab](https://www.indiehackers.com/product/porelab)
+
+## Glama MCP Server Listing
+
+[![inci-comedogenic-parser MCP server](https://glama.ai/mcp/servers/victorjones2027/inci-comedogenic-parser/badges/score.svg)](https://glama.ai/mcp/servers/victorjones2027/inci-comedogenic-parser)
+
+You can also view this server on [Glama](https://glama.ai/mcp/servers/victorjones2027/inci-comedogenic-parser) to:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## License
 
