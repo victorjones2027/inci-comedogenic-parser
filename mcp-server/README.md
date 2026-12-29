@@ -1,4 +1,6 @@
 # porelab-inci-mcp-server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-victorjones2027-inci-comedogenic-parser-aeb095c9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-victorjones2027-inci-comedogenic-parser-aeb095c9)
+
 
 Zero-dependency local **Model Context Protocol (MCP)** server (Node.js 18+, stdio JSON-RPC 2.0) for offline cosmetic **INCI** ingredient checking across **912 canonical rules**.
 
