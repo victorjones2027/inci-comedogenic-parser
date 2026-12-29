@@ -2,7 +2,20 @@
 
 Zero-dependency JavaScript (ESM) utility for parsing cosmetic **INCI (International Nomenclature of Cosmetic Ingredients)** labels, estimating the **1% formulation threshold line**, and running heuristic **non-comedogenic, fungal-acne (Malassezia), and pregnancy safety** checks.
 
-Built and maintained by [**PoreLab**](https://noncomedogenicchecker.com/) — try the full free web app with **436+ canonical INCI rules**, **700+ aliases**, **emulsifier synergy checks**, and **AI bottle label photo OCR** at [noncomedogenicchecker.com](https://noncomedogenicchecker.com/).
+Built and maintained by [**PoreLab**](https://noncomedogenicchecker.com/) - try the full free web app with **912 canonical INCI rules**, **863 aliases**, **emulsifier synergy checks**, and **AI bottle label photo OCR** at [noncomedogenicchecker.com](https://noncomedogenicchecker.com/).
+
+## Open Datasets (MIT)
+
+Two pure-ASCII, MIT-licensed CSV datasets are included in [`data/`](./data/) and attached to the `v1.0.0` release:
+
+- **`data/inci-comedogenic-fungal-acne-reference-2026.csv`** (913 lines: header + **912 canonical INCI rules**)
+  - Columns: `inci_name`, `aliases`, `functional_role`, `comedogenic_rating`, `comedogenic_tier`, `fungal_acne_trigger`, `pregnancy_safety`, `irritant_level`, `mechanism_or_rationale`, `reference_url`.
+  - Coverage: 69 high-comedogenic (rating 3-5), 120 comedogenic flagged (rating >= 2), 219 Malassezia / fungal-acne triggers, 58 pregnancy flags, 71 barrier irritant flags.
+- **`data/porelab-top100-inci-audit-2026.csv`** (101 lines: header + **100 bestselling skincare, SPF, and makeup formulas**)
+  - Columns: `rank`, `id`, `product_name`, `category`, `product_type`, `inci_count`, `pore_score`, `pore_status`, `fungal_score`, `fungal_status`, `pregnancy_score`, `pregnancy_status`, `sensitive_score`, `sensitive_status`, `top_pore_triggers`, `top_fungal_triggers`, `audit_url`.
+  - Headline findings: **9/100** clear all 4 modes, **88%** trigger a Malassezia marker, **29** score Pore >= 80 yet FA < 70, **60/100** avg SPF pregnancy score.
+
+Explore the full benchmark and charts at [noncomedogenicchecker.com/research/top-100-skincare-comedogenic-audit-2026/](https://noncomedogenicchecker.com/research/top-100-skincare-comedogenic-audit-2026/).
 
 ## Why Positional 1%-Line Weighting Matters
 
@@ -43,14 +56,16 @@ npm test
 
 ## Live Online Tools (Powered by PoreLab)
 
-- [Non-Comedogenic & Skincare Ingredient Checker](https://noncomedogenicchecker.com/) — Full 436+ INCI database & 4-mode analyzer
-- [Pore-Clogging Ingredients Checker & Directory](https://noncomedogenicchecker.com/pore-clogging-ingredients-checker/) — Searchable 0–5 comedogenic scale table
-- [Fungal Acne (Malassezia) Checker](https://noncomedogenicchecker.com/fungal-acne-checker/) — Esters, fatty acids, polysorbates & oils screener
-- [How to Read the INCI 1% Line Guide](https://noncomedogenicchecker.com/guides/how-to-read-inci-1-percent-line/) — Methodology & limitations
+- [Non-Comedogenic & Skincare Ingredient Checker](https://noncomedogenicchecker.com/) - Full 912-rule INCI database & 4-mode analyzer
+- [Pore-Clogging Ingredients Checker & Directory](https://noncomedogenicchecker.com/pore-clogging-ingredients-checker/) - Searchable 0-5 comedogenic scale table
+- [Fungal Acne (Malassezia) Checker](https://noncomedogenicchecker.com/fungal-acne-checker/) - Esters, fatty acids, polysorbates & oils screener
+- [How to Read the INCI 1% Line Guide](https://noncomedogenicchecker.com/guides/how-to-read-inci-1-percent-line/) - Methodology & limitations
+- [Top 100 Skincare Comedogenic Audit (2026)](https://noncomedogenicchecker.com/research/top-100-skincare-comedogenic-audit-2026/) - Benchmark report & open CSV
+- [Embeddable INCI Checker Widget](https://noncomedogenicchecker.com/embed/) - Zero-login iframe configurator for blogs & docs
 
 ## Disclaimer
 
-This library is an educational cosmetic INCI parsing heuristic, not medical or dermatological advice.
+This library and its accompanying datasets are educational cosmetic INCI parsing heuristics, not medical or dermatological advice.
 
 ## Publications & References
 
@@ -66,7 +81,7 @@ This library is an educational cosmetic INCI parsing heuristic, not medical or d
 - [GitHub Gist: inci-1-percent-parser.js](https://gist.github.com/victorjones2027/e4e38a06f227037fba4cbbb468293423)
 - [DEV Community: Parsing Cosmetic INCI Labels in JavaScript](https://dev.to/victorjones2027/parsing-cosmetic-inci-labels-in-javascript-handling-the-1-rule-slash-copolymers-emulsifier-2c07)
 - [DEV Community: We Audited 32 Viral Skincare, SPF & Makeup Formulas](https://dev.to/victorjones2027/we-audited-32-viral-skincare-spf-makeup-formulas-with-551-inci-rules-only-3-passed-all-4-modes-4kld)
-- [Hashnode: Beyond 0–5 Pore Ratings (Malassezia & Pregnancy Rules)](https://victorjones2027.hashnode.dev/beyond-0-5-pore-ratings-engineering-fungal-acne-pregnancy-safe-inci-rules-in-javascript)
+- [Hashnode: Beyond 0-5 Pore Ratings (Malassezia & Pregnancy Rules)](https://victorjones2027.hashnode.dev/beyond-0-5-pore-ratings-engineering-fungal-acne-pregnancy-safe-inci-rules-in-javascript)
 - [Substack: We Audited 100 Viral Skincare Bestsellers Across 4 Safety Modes](https://victorjones828097.substack.com/p/we-audited-100-viral-skincare-bestsellers)
 - [WordPress: How 1%-Line Positional Weighting Changes Non-Comedogenic & Fungal Acne Scores](https://noncomedogenicchecker.wordpress.com/2026/12/22/how-1-line-positional-weighting-changes-non-comedogenic-fungal-acne-scores-2026-audit/)
 - [Blogger: 2026 Non-Comedogenic & Fungal Acne Guide](https://porelab-inci.blogspot.com/2026/12/2026-non-comedogenic-fungal-acne-guide.html)
@@ -81,4 +96,4 @@ This library is an educational cosmetic INCI parsing heuristic, not medical or d
 
 ## License
 
-MIT © Victor Jones
+MIT (c) 2026 Victor Jones
