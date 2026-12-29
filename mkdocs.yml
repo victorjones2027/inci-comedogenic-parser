@@ -1,0 +1,13 @@
+site_name: inci-comedogenic-parser
+site_description: Zero-dependency JavaScript INCI 1%-line parser and open 912-ingredient cosmetic chemistry reference dataset from PoreLab.
+site_url: https://noncomedogenicchecker.com/
+repo_url: https://github.com/victorjones2027/inci-comedogenic-parser
+repo_name: victorjones2027/inci-comedogenic-parser
+edit_uri: edit/main/docs/
+
+theme:
+  name: readthedocs
+
+nav:
+  - Home: index.md
+  - Open Dataset (2026): dataset.md
