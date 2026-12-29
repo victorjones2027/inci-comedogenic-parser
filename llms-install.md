@@ -48,7 +48,7 @@ Smoke test prompt:
 
 > Use `porelab-inci` to check: `Aqua, Glycerin, Niacinamide, Cetearyl Alcohol, Ceteareth-20, Phenoxyethanol` as `leave-on`.
 
-Expected result: identifies `Phenoxyethanol` near the 1% line, flags `Cetearyl Alcohol` + `Ceteareth-20` emulsifier synergy above the 1% line, and returns deterministic scores with educational-heuristic disclaimer.
+Expected result: returns JSON with `database_rules: 912`, `matched_count: 6`, detects the 1%-line anchor (`Niacinamide` at position 3), outputs 4-mode scores (`comedogenic: 80`, `fungal_acne: 100`), and includes the educational-heuristic disclaimer.
 
 ## Optional: Run Directly From Source
 
