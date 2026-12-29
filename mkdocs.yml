@@ -11,3 +11,4 @@ theme:
 nav:
   - Home: index.md
   - Open Dataset (2026): dataset.md
+  - Safe Swaps Benchmark (2026): safe-swaps-benchmark.md
